@@ -1,0 +1,2 @@
+# WEBGIS
+PRATIKUM 7
